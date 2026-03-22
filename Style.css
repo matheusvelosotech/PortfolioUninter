@@ -1,0 +1,202 @@
+/* Variáveis de cor: facilitando o Dark Mode e mantendo o vermelho da Portfolio.*/
+:root {
+    --vermelho-principal: #C8102E; 
+    --vermelho-hover: #9e0b24;
+    /* Cores do Modo Escuro Padrão */
+    --cor-texto: #e0e0e0;
+    --cor-fundo: #121212;
+    --cor-card: #1e1e1e;
+    --cor-borda: #444444;
+}
+
+/* Cores do Modo Claro - Aplicado quando o body ganha a classe 'light-theme' */
+body.light-theme {
+    --cor-texto: #333333;
+    --cor-fundo: #f8f9fa;
+    --cor-card: #ffffff;
+    --cor-borda: #cccccc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* MENU DE NAVEGAÇÃO */
+nav {
+    background-color: var(--vermelho-principal);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 15px 0;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.menu-ativo {
+    color: #ffcccc;
+}
+
+/* BOTÃO DE TEMA (CLARO/ESCURO) */
+#btn-tema {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+}
+
+#btn-tema:hover {
+    background-color: white;
+    color: var(--vermelho-principal);
+}
+
+
+section {
+    display: none; 
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    min-height: 80vh; 
+    animation: fadeIn 0.4s ease-in-out; 
+}
+
+section.secao-ativa {
+    display: flex; /*flex para poder centralizar */
+    flex-direction: column;
+    justify-content: center; /* Isso empurra o conteúdo para o meio exato */
+}
+
+/* Animação para a transição de páginas */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+section h2 {
+    color: var(--vermelho-principal);
+    border-bottom: 3px solid var(--vermelho-principal);
+    display: inline-block;
+    margin-bottom: 30px;
+    padding-bottom: 5px;
+    align-self: flex-start; 
+}
+
+/* CARDS E FORMULÁRIOS */
+.card {
+    background-color: var(--cor-card);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    border-left: 5px solid var(--vermelho-principal);
+    transition: background-color 0.3s ease;
+}
+
+.card h3 {
+    color: var(--vermelho-principal);
+    margin-bottom: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-card);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input, textarea {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    font-family: inherit;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--vermelho-principal);
+}
+
+.btn-enviar {
+    background-color: var(--vermelho-principal);
+    color: #ffffff;
+    border: none;
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: var(--vermelho-hover);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--cor-card);
+    color: var(--cor-texto);
+    margin-top: 40px;
+    border-top: 1px solid var(--cor-borda);
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 10px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        margin-bottom: 10px;
+    }
+}

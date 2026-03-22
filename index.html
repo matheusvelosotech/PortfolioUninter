@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matheus Alexandre | Portfólio</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#sobre" class="nav-link menu-ativo">Sobre Mim</a></li>
+            <li><a href="#formacao" class="nav-link">Formação</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+            <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+        <button id="btn-tema">Modo Claro</button>
+    </nav>
+
+    <section id="sobre" class="secao-ativa">
+        <h2>Sobre Mim</h2>
+        <div class="card">
+            <p>Olá! Meu nome é <strong>Matheus Alexandre Gonçalves Veloso</strong>.</p>
+            <p>Sou Analista de Dados na Cargill, focado em inteligência de negócios. Utilizo diariamente ferramentas como SQL, Python e Power BI para análise de dados, relatórios e criação de dashboards analíticos que auxiliam na tomada de decisão da empresa.</p>
+            <p>Além da minha paixão por tecnologia e engenharia de software, tenho uma forte conexão com a música. Sou formado como Técnico em Violão, o que me ensinou sobre disciplina, padrão e criatividade – habilidades que aplico constantemente na resolução de problemas lógicos na programação.</p>
+        </div>
+    </section>
+
+    <section id="formacao">
+        <h2>Formação Acadêmica</h2>
+        <div class="card">
+            <h3>Engenharia de Software</h3>
+            <p><strong>Instituição:</strong> Centro Universitário Internacional (UNINTER)</p>
+            <p><strong>Status:</strong> Em andamento</p>
+        </div>
+        <div class="card">
+            <h3>Análise e Desenvolvimento de Sistemas (ADS)</h3>
+            <p><strong>Instituição:</strong> IMEPAC</p>
+            <p><strong>Status:</strong> Concluído (2021)</p>
+        </div>
+        <div class="card">
+            <h3>Técnico em Música (Violão)</h3>
+            <p><strong>Instituição:</strong> Conservatório Estadual de Música Raul Belém</p>
+            <p><strong>Status:</strong> Concluído</p>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+        <div class="card">
+            <h3>Análise de Dados / Cargill</h3>
+            <p>Atuação no desenvolvimento e estruturação de dados focados na área de negócios corporativos. Aplicação prática de pipelines de dados utilizando Python e consultas complexas em SQL para otimização de rotinas.</p>
+        </div>
+        <div class="card">
+            <h3>Projetos Acadêmicos (IMEPAC / UNINTER)</h3>
+            <p>Desenvolvimento e aplicação de projetos focados em Engenharia de Software e Desenvolvimento Web, aplicando a teoria acadêmica em cenários reais de TI.</p>
+        </div>
+        <div class="card">
+            <h3>Produção Musical / MuseHub</h3>
+            <p>Criação e composição de arranjos musicais utilizando a plataforma MuseHub e instrumentos virtuais. Este projeto une a minha bagagem de tecnologia de áudio com a minha formação técnica no conservatório.</p>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <form id="form-contato">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <label for="email">E-mail Profissional:</label>
+            <input type="email" id="email" placeholder="exemplo@email.com">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" rows="5" placeholder="Como posso ajudar?"></textarea>
+
+            <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Matheus Alexandre. Projeto Acadêmico UNINTER.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
